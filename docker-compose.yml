@@ -1,0 +1,17 @@
+services:
+  preguntas-por-dinero:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        APP_CONTEXT_PATH: /questionsForMoney
+    container_name: preguntas-por-dinero
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      PORT: 8081
+      APP_CONTEXT_PATH: /questionsForMoney
+      SQLITE_URL: jdbc:sqlite:/app/data/jeopardy.db?busy_timeout=5000
+    volumes:
+      - ./data:/app/data

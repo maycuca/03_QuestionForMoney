@@ -1,0 +1,21 @@
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.tsbuildinfo
+
+# Backend
+backend/target/
+backend/src/main/resources/static/
+/backend/data/
+/data/
+
+# Logs
+*.log
+npm-debug.log*
